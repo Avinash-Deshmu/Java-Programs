@@ -1,0 +1,26 @@
+class Area
+{
+ String name;
+int id,sal;
+ void setLW(string NAME,int ID int SAL)
+  {
+    name=NAME;
+    id=ID;
+    sal=SAL;
+    }
+   int progress
+   void ShowArea()
+    {
+      System.out.printf("Area of rectacngel is%d\n",a*b);
+     }
+    
+  }
+public class RectArea
+{
+ public static void main(String args[])
+ {
+   Area a=new Area();
+   a.setLW(10,5);
+   a.ShowArea();
+  }
+}

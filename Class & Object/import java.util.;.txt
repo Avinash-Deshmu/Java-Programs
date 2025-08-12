@@ -1,0 +1,26 @@
+import java.util.*;
+class redius
+{
+ 
+ float redius;,pi=3.14;
+public void setredius(float redius,float pi)
+ {
+  r=redius;
+ }
+ public void Showarea()
+ {
+  System.out.println("the area is"+r*r*pi);
+ }
+}
+public class rediusApp
+{
+ public static void main(String args[])
+  {
+    Scanner sc=new Scanner(System.in);
+    System.out.println("enter the value of redius");
+    float redius=sc.nextInt();
+    redius R=new redius();
+    R.setredius(redius);
+    R.Showarea();
+   }
+ }

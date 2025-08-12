@@ -1,0 +1,38 @@
+case 1:
+        for(i=0;i<e.length;i++)
+          {
+           System.out.print(e[i].setid()+""+e[i].setname()+""+e[i].setaddress()+""e[i].setsal()+""e[i].setcontact()+""+e[i].setemail());
+          }
+       
+        break;
+
+ int i;
+  
+    Company c=new Company();
+
+   Employee e1=new Employee();
+   e1.setid(100);
+   e1.setname("Avinash");
+   e1.setaddress("Chikhli");
+   e1.setsal(40000);
+   e1.setcontact(8554926444l);
+   e1.setemail("deshmukavinash@gmail.com");
+   
+   Employee e2=new Employee();
+   e2.setid(101);
+   e2.setname("Abhi");
+   e2.setaddress("Chinchwad");
+   e2.setsal(70000);
+   e2.setcontact(85554926444l);
+   e2.setemail("abhishek@gmail.com");
+
+   Employee e3=new Employee();
+   e3.setid(102);
+   e3.setname("Sonam");
+   e3.setaddress("talegaon");
+   e3.setsal(50000);
+   e3.setcontact(8554926444l);
+   e3.setemail("sonam@gmail.com");
+   
+    
+    c.setdeatails(e1,e2,e3);

@@ -1,0 +1,21 @@
+class FindSM
+{
+ int x;
+  void setValue(int ...x)
+  {
+   int sm=x[0};
+   int m=x[0];
+   for(int i=0;i<x.length;i++)
+     {
+      for(int j=i+1;j<x.length;j++)
+       {
+         if(x[j]>m)
+           {
+            sm=m;
+            m=x[j];
+            }
+        }
+      }
+     
+  }
+}

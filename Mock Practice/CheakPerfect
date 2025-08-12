@@ -1,0 +1,30 @@
+import java.util.*;
+class perfect
+{   int no;
+    void setValue()
+    {
+     Scanner sc=new Scanner(System.in);
+     System.out.println("Enter the number");
+     no=sc.nextInt();
+    }
+    void checkPerfect()
+    {
+        for(int i=1;i<no;i++)
+        {
+            if(no%i==0)
+            {
+                 System.out.print(i);
+            }
+        }
+
+    }
+}
+public class CheakPerfect
+{
+    public static void main(String args[])
+    {
+        perfect p= new perfect();
+        p.setValue();
+        p.checkPerfect();
+    }
+}
